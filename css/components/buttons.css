@@ -1,0 +1,16 @@
+button {
+  all: unset;
+}
+
+.btn-primary{
+  display: inline-block;
+  background-color: #7286D3;
+  color: #FFF2F2;
+  padding: 16px 36px;
+  border-radius: 50px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.btn-primary:hover{
+  background-color: #5a69a3;
+}
